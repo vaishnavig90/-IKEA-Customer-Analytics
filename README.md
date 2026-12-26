@@ -93,15 +93,6 @@ IKEA-Customer-Analytics/
 ├── Dashboard/
 │
 └── README.md
-```
-
-## Current Project Status
-
-- [x] SQL Data Cleaning
-- [x] Python RFM Analysis
-- [x] Customer Segmentation
-- [x] Churn Flag Creation
-- [ ] Power BI Dashboard
 
 ## Expected Outcome
 
