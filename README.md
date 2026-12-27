@@ -96,8 +96,7 @@ IKEA-Customer-Analytics/
 
 ## Expected Outcome
 
-This project helps understand customer value and purchasing behaviour. The analysis can help businesses identify important customers and plan better customer retention strategies.
-
-## Author
+This project helps understand customer value and purchasing behaviour.
+The analysis can help businesses identify important customers and plan better customer retention strategies.
 
 **Vaishnavi Gade**
